@@ -8,6 +8,7 @@ Leetcode DSA Solution
 | ------- |
 | [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
 ## Bit Manipulation
 |  |
@@ -29,4 +30,5 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
