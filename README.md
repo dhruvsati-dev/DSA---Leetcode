@@ -23,6 +23,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0050-powx-n) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -40,4 +41,8 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
