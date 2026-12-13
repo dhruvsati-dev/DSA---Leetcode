@@ -6,9 +6,14 @@ Leetcode DSA Solution
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
