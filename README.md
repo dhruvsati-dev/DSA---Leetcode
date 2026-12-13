@@ -12,6 +12,7 @@ Leetcode DSA Solution
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -20,6 +21,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -30,6 +32,7 @@ Leetcode DSA Solution
 | ------- |
 | [0053-maximum-subarray](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -73,4 +76,16 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
