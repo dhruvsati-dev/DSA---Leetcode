@@ -50,6 +50,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0206-reverse-linked-list) |
 ## Stack
 |  |
 | ------- |
@@ -88,4 +89,8 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
