@@ -9,6 +9,7 @@ Leetcode DSA Solution
 | [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0053-maximum-subarray) |
+| [0074-search-a-2d-matrix](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
@@ -82,6 +83,7 @@ Leetcode DSA Solution
 ## Binary Search Tree
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 ## Sorting
@@ -101,4 +103,8 @@ Leetcode DSA Solution
 | ------- |
 | [0206-reverse-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0876-middle-of-the-linked-list) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
