@@ -13,6 +13,7 @@ Leetcode DSA Solution
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
+| [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -81,6 +82,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 ## Sorting
 |  |
 | ------- |
