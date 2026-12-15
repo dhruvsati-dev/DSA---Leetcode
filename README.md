@@ -15,6 +15,7 @@ Leetcode DSA Solution
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
@@ -30,6 +31,7 @@ Leetcode DSA Solution
 | ------- |
 | [0009-palindrome-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -46,6 +48,7 @@ Leetcode DSA Solution
 | ------- |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
 |  |
