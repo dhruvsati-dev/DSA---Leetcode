@@ -8,6 +8,7 @@ Leetcode DSA Solution
 | ------- |
 | [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -44,6 +45,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0876-middle-of-the-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
 |  |
