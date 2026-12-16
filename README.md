@@ -17,6 +17,7 @@ Leetcode DSA Solution
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 | [1929-concatenation-of-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1929-concatenation-of-array) |
@@ -29,6 +30,7 @@ Leetcode DSA Solution
 | ------- |
 | [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0217-contains-duplicate) |
 ## Math
 |  |
 | ------- |
@@ -101,6 +103,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0217-contains-duplicate) |
 ## Counting
 |  |
 | ------- |
