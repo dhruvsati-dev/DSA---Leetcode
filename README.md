@@ -19,6 +19,7 @@ Leetcode DSA Solution
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
+| [1929-concatenation-of-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1929-concatenation-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -125,4 +126,8 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
