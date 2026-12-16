@@ -9,6 +9,7 @@ Leetcode DSA Solution
 | [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -42,6 +43,7 @@ Leetcode DSA Solution
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
@@ -49,6 +51,7 @@ Leetcode DSA Solution
 | ------- |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
@@ -63,6 +66,7 @@ Leetcode DSA Solution
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
@@ -117,4 +121,8 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0238-product-of-array-except-self) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
