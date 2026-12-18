@@ -29,12 +29,14 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0217-contains-duplicate) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 ## Divide and Conquer
@@ -133,4 +135,8 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1929-concatenation-of-array) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
