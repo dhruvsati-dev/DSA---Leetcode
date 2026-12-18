@@ -15,6 +15,7 @@ Leetcode DSA Solution
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0217-contains-duplicate) |
@@ -59,6 +60,7 @@ Leetcode DSA Solution
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
@@ -103,6 +105,7 @@ Leetcode DSA Solution
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 ## Sorting
 |  |
