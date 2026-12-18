@@ -21,6 +21,7 @@ Leetcode DSA Solution
 | [0238-product-of-array-except-self](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 | [1929-concatenation-of-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1929-concatenation-of-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -39,6 +40,7 @@ Leetcode DSA Solution
 | [0013-roman-to-integer](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -63,6 +65,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -106,6 +109,7 @@ Leetcode DSA Solution
 | ------- |
 | [0169-majority-element](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0217-contains-duplicate) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
