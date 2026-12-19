@@ -86,6 +86,7 @@ Leetcode DSA Solution
 | [0094-binary-tree-inorder-traversal](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Tree
 |  |
 | ------- |
@@ -148,6 +149,7 @@ Leetcode DSA Solution
 ## Simulation
 |  |
 | ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1929-concatenation-of-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1929-concatenation-of-array) |
 ## String
 |  |
@@ -156,4 +158,5 @@ Leetcode DSA Solution
 | [0125-valid-palindrome](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->
