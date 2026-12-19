@@ -63,6 +63,7 @@ Leetcode DSA Solution
 | [0011-container-with-most-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0042-trapping-rain-water) |
+| [0125-valid-palindrome](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0344-reverse-string) |
@@ -152,6 +153,7 @@ Leetcode DSA Solution
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0013-roman-to-integer) |
+| [0125-valid-palindrome](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
