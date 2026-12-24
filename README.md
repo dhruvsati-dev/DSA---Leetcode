@@ -22,6 +22,7 @@ Leetcode DSA Solution
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0704-binary-search) |
 | [1929-concatenation-of-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/1929-concatenation-of-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -66,6 +67,7 @@ Leetcode DSA Solution
 | [0125-valid-palindrome](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/dhruvsati-dev/DSA---Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
